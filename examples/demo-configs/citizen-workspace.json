@@ -1,0 +1,50 @@
+{
+  "projectName": "Citizen H5 Workspace",
+  "staticDir": "/path/to/your/dist",
+  "preview": {
+    "port": 5174,
+    "host": "127.0.0.1",
+    "historyApiFallback": true,
+    "enableCors": true
+  },
+  "proxyRoutes": [
+    {
+      "path": "/fcmis",
+      "enabled": true
+    },
+    {
+      "path": "/nfgl",
+      "enabled": true
+    },
+    {
+      "path": "/cas",
+      "enabled": true
+    },
+    {
+      "path": "/ccs",
+      "enabled": true
+    },
+    {
+      "path": "/file",
+      "enabled": true
+    }
+  ],
+  "environments": [
+    {
+      "name": "Local Dist",
+      "proxyTarget": "http://127.0.0.1:5174",
+      "previewUrl": "http://127.0.0.1:5174"
+    },
+    {
+      "name": "QA Gateway",
+      "proxyTarget": "https://qa.example.com"
+    },
+    {
+      "name": "Prod Mirror",
+      "proxyTarget": "https://prod.example.com",
+      "readonly": true
+    }
+  ],
+  "activeEnvironment": "QA Gateway",
+  "notes": "Replace the paths and targets with your own project values."
+}

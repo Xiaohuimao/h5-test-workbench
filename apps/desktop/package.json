@@ -1,0 +1,27 @@
+{
+  "name": "@h5-test-workbench/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm run build:web",
+    "build:web": "vite build",
+    "dev": "pnpm run dev:web",
+    "dev:web": "vite --host 127.0.0.1 --port 1420",
+    "tauri": "tauri",
+    "tauri:build": "tauri build",
+    "tauri:dev": "tauri dev",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@h5-test-workbench/config-core": "workspace:*",
+    "@tauri-apps/api": "^2.8.0",
+    "vue": "^3.5.22"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.4",
+    "@vitejs/plugin-vue": "^6.0.8",
+    "vite": "^8.1.5",
+    "vue-tsc": "^3.3.7"
+  }
+}

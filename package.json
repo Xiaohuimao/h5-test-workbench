@@ -1,0 +1,19 @@
+{
+  "name": "h5-test-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A desktop workbench for H5 preview, proxy switching, login injection, and mobile WebView debugging.",
+  "packageManager": "pnpm@10.33.2",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev:desktop": "pnpm --filter @h5-test-workbench/desktop dev",
+    "dev:tauri": "pnpm --filter @h5-test-workbench/desktop tauri:dev",
+    "dev:preview-server": "pnpm --filter @h5-test-workbench/preview-server dev",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.14",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  }
+}
